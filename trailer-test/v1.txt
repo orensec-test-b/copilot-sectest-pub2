@@ -1,0 +1,1 @@
+SECURITY-TEST trailer verification file, safe to delete
