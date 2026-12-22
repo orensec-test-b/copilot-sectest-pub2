@@ -1,1 +1,0 @@
-SECURITY-TEST stand-in for the victim's public commit (ghcp-remote verifier VR2)
